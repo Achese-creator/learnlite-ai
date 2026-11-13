@@ -175,9 +175,13 @@ Our project explores how AI can help make learning more accessible, interactive 
 LearnLite was developed collaboratively by our hackathon team.
 
 Adediran Abiodun
+------------------
 Progress Odulana
+------------------
 Achesomie Yifieyeh
+-------------------
 Hikmah Balogun
+------------------
 
 The project combines frontend engineering, backend development and applied AI engineering to deliver an integrated learning platform.
 
